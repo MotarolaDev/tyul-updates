@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "version": "2026.11.29.1",
+  "published": "2026-11-27T13:05:31+00:00",
+  "sha256": "471b1791a5de15ffdd7d4f4910d4ec39a1a56e358c78496d5d47e89e3f77f91f",
+  "size": 130372,
+  "url": "signatures-db.json.gz",
+  "min_engine": "1.0.0",
+  "signature": "HCakcjLZbbA4s+3R86sJKHr00RH5J+DAsadSw56UkxVulYSGTFtCqXvVz7dx/qrK8GPzN7M13lhnNs4l0aeR1ss1Tvgcf2KpByAgXIyhvOZ3JAk8ELwb/hxwgxBUBDtCWEyJALf2RV7GL6A9704fWrnoaTzE17VVourOj4UQblZlDwKFMj7Be8GgOpbQWagSxmnkoEaJZWW8mgOkqd0MjUJgvhELk50aH2YMIxxS6qpEiKWyjKYj0FfrOHjUXFbn40K+RtSE8jvtaCtqhcp8O7JxDdbsTh7TDhawrK9t9OJmXvCd11YRh/02gJtcpyvj52NrA0Re6ABLhKJxL9wLzg=="
+}
